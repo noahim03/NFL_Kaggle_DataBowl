@@ -1,0 +1,68 @@
+[
+  {
+    "number": 1,
+    "file": "outputs/figures/fig01_scouting_review.png",
+    "title": "Malik Heath\u2019s Combine speed-outs",
+    "caption": "Each dot marks one 10 Hz frame on a smoothed path. The horizontal brackets measure outward displacement in the five frames after the detected turn. Both panels use the same scale. The receiver was closest to the median progress among repeat participants with at least 20 complete NFL movement routes.",
+    "alt": "Two side-by-side paths for Malik Heath, aligned at the detected turn. Attempt 1 covered 2.64 yards outward, with entry speed 6.48 yd/s and turn angle 57.4\u00b0. Attempt 2 covered 2.91 yards outward, with entry speed 6.43 yd/s and turn angle 65.4\u00b0."
+  },
+  {
+    "number": 2,
+    "file": "outputs/figures/fig02_sample_funnel.png",
+    "title": "Which receivers and routes enter the comparison?",
+    "caption": "Eligibility is counted from supplied files after limiting the Combine and NFL roster positions to WR. The bottom two rows branch from the usable-cut sample. Players contribute unequal route counts; model training and evaluation weight each player equally.",
+    "alt": "Combine WR cohort: 106 players; NFL OUT labels: 80 players, 3349 routes; WR / slot; valid play: 78 players, 3274 routes; Raw tracking available: 78 players, 3272 routes; Usable Combine + NFL cuts: 77 players, 2929 routes; Movement outcome: 76 players, 2865 routes; Separation + throw timing: 76 players, 2571 routes"
+  },
+  {
+    "number": 3,
+    "file": "outputs/figures/fig03_traditional_and_geometry.png",
+    "title": "What does the sensor measure beyond straight-line speed?",
+    "caption": "One point per Combine WR; attempts are summarized by the player median. Correlations are descriptive, using complete pairs without filling missing test times. Entry speed can mechanically influence outward displacement, so the stronger predictive baseline also includes Combine entry speed and turn angle. 40-yard dash time (s): n=96, Spearman rho=-0.188; Speed entering the turn (yd/s): n=106, Spearman rho=0.686.",
+    "alt": "Two player-level scatterplots compare half-second outward progress with 40 time and entry speed; draft years have different colors. 40-yard dash time (s): n=96, Spearman rho=-0.188; Speed entering the turn (yd/s): n=106, Spearman rho=0.686"
+  },
+  {
+    "number": 4,
+    "file": "outputs/figures/fig04_throw_timing.png",
+    "title": "When did the quarterback release the ball?",
+    "caption": "Release time relative to the receiver's detected turn on routes with timed separation. The four rows are before the turn, during the half-second, exactly at its end, and later. A play can include several receivers. Target status is an observed label. Targeted, 874 routes. 657 releases before the endpoint (75.2%). Counts from top to bottom are 209, 448, 55, 162. Untargeted, 1,697 routes. 846 releases before the endpoint (49.9%). Counts from top to bottom are 337, 509, 88, 763.",
+    "alt": "Release time relative to the receiver's detected turn on routes with timed separation. The four rows are before the turn, during the half-second, exactly at its end, and later. A play can include several receivers. Target status is an observed label. Targeted, 874 routes. 657 releases before the endpoint (75.2%). Counts from top to bottom are 209, 448, 55, 162. Untargeted, 1,697 routes. 846 releases before the endpoint (49.9%). Counts from top to bottom are 337, 509, 88, 763."
+  },
+  {
+    "number": 5,
+    "file": "outputs/figures/fig05_heldout_value.png",
+    "title": "How much error did the full model save?",
+    "caption": "Error for the indicated baseline minus error for the full model. The two axes use different scales. The final row isolates progress and its timing interaction for separation. Intervals condition on fitted folds. NFL lateral progress versus context, improvement +0.0008 yd, 95% interval [-0.0030, +0.0055]. NFL lateral progress versus traditional, improvement +0.0000 yd, 95% interval [-0.0014, +0.0014]. NFL lateral progress versus geometry, improvement -0.0002 yd, 95% interval [-0.0011, +0.0005]. Separation at the throw versus context, improvement -0.0299 yd, 95% interval [-0.0630, -0.0026]. Separation at the throw versus traditional, improvement -0.0001 yd, 95% interval [-0.0113, +0.0121]. Separation at the throw versus geometry, improvement -0.0066 yd, 95% interval [-0.0141, +0.0005].",
+    "alt": "Error for the indicated baseline minus error for the full model. The two axes use different scales. The final row isolates progress and its timing interaction for separation. Intervals condition on fitted folds. NFL lateral progress versus context, improvement +0.0008 yd, 95% interval [-0.0030, +0.0055]. NFL lateral progress versus traditional, improvement +0.0000 yd, 95% interval [-0.0014, +0.0014]. NFL lateral progress versus geometry, improvement -0.0002 yd, 95% interval [-0.0011, +0.0005]. Separation at the throw versus context, improvement -0.0299 yd, 95% interval [-0.0630, -0.0026]. Separation at the throw versus traditional, improvement -0.0001 yd, 95% interval [-0.0113, +0.0121]. Separation at the throw versus geometry, improvement -0.0066 yd, 95% interval [-0.0141, +0.0005]."
+  },
+  {
+    "number": 6,
+    "file": "outputs/figures/fig06_robustness.png",
+    "title": "Does the result survive different evaluation choices?",
+    "caption": "Top: traditional-to-sensor gains across ten fixed player-fold assignments, refitting and tuning each time; this range is not a confidence interval. Bottom: a separate post-draft forecast uses only Combine/draft inputs to estimate rookie player means among receivers with at least five eligible routes. Its target differs from the primary route outcome. Whiskers are conditional paired player-bootstrap 95% intervals. The exploratory movement gain in player CV does not recur in the 2025 holdout. All extensions follow the initial primary result.",
+    "alt": "Top: traditional-to-sensor gains across ten fixed player-fold assignments, refitting and tuning each time; this range is not a confidence interval. Bottom: a separate post-draft forecast uses only Combine/draft inputs to estimate rookie player means among receivers with at least five eligible routes. Its target differs from the primary route outcome. Whiskers are conditional paired player-bootstrap 95% intervals. The exploratory movement gain in player CV does not recur in the 2025 holdout. All extensions follow the initial primary result."
+  },
+  {
+    "number": 7,
+    "file": "outputs/figures/fig07_measurement_stability.png",
+    "title": "How stable is the movement measurement?",
+    "caption": "Left: player-median metric rankings under fixed alternative windows and \u00b10.1 s midpoint shifts; correlations are descriptive. Right: the first two chronological Combine attempts among repeat participants, with the identity line. All repeats are from the same calendar day. Their signed differences vary by class and can reflect turn geometry, execution or protocol; they are not isolated sensor noise. Repeat participants are a small selected subset. Rank stability is not proof of construct validity or NFL predictive value. Midpoint 0.1 s earlier: rho=0.980, n=106; Midpoint 0.1 s later: rho=0.986, n=106; 0.3 s window: rho=0.978, n=106; 0.7 s window: rho=0.983, n=106; Repeated attempts: n=17, rho=0.510, mean absolute difference=0.222 yd.",
+    "alt": "Window and midpoint sensitivity correlations beside repeated-attempt measurements. Midpoint 0.1 s earlier: rho=0.980, n=106; Midpoint 0.1 s later: rho=0.986, n=106; 0.3 s window: rho=0.978, n=106; 0.7 s window: rho=0.983, n=106; Repeated attempts: n=17, rho=0.510, mean absolute difference=0.222 yd"
+  },
+  {
+    "number": 8,
+    "file": "outputs/figures/fig08_movement_example.png",
+    "title": "The same movement, measured in two settings",
+    "caption": "Illustration: Elic Ayomanor, chosen nearest the median Combine metric among receivers with at least 20 routes with both outcomes. The panels show his closest-to-median Combine attempt and first such NFL route. Coordinates are rotated/reflected and centered on the detected 45\u00b0 turn midpoint. The reference axis is the initial movement stem in the Combine and the offense's downfield direction in NFL tracking. Orange marks the measured window; gray is context. NFL smoothing and plotted observations stop at the first arrival/contact/terminal event. Outward progress is perpendicular displacement, not total path length or a foot-plant measurement.",
+    "alt": "Paired Combine and NFL trajectories with the turn midpoint, first half-second, and NFL throw marked. Illustration: Elic Ayomanor, chosen nearest the median Combine metric among receivers with at least 20 routes with both outcomes. The panels show his closest-to-median Combine attempt and first such NFL route. This untargeted route had a release lag of -0.8 s.",
+    "example": {
+      "name": "Elic Ayomanor",
+      "opponent": "DEN",
+      "play_id": 135,
+      "game_id": 2025090708,
+      "targeted": false,
+      "throw_after_break": -0.8,
+      "game_exit_distance_05": 2.436571428571419,
+      "separation_at_pass_forward": 2.47163915634155
+    }
+  }
+]
